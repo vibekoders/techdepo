@@ -25,7 +25,7 @@ web-sys = { workspace = true, features = ["Window", "Document", "Element", "Html
 js-sys.workspace = true
 
 # Installed by `dx components add` from dioxus-daisyui-components (see src/components/README.md).
-dioxus-field = { version = "0.8.0", default-features = false }
+dioxus-field = { version = "0.9.0", default-features = false }
 dioxus-primitives = { git = "https://github.com/DioxusLabs/components", rev = "bf007c15d0cf4d04d3181cc46cf12325aa773955", version = "0.0.1", default-features = false, features = ["router", "web"] }
 
 # The SPA runs in the browser only.
